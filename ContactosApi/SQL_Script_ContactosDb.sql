@@ -1,0 +1,5 @@
+﻿CREATE TABLE Contactos(
+    Id INT PRIMARY KEY IDENTITY(1,1),
+    Nombre NVARCHAR(100) NOT NULL,
+    Telefono NVARCHAR(50) NOT NULL
+);
